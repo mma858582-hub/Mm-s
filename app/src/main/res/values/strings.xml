@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FF MAX BOOSTER</string>
+    <string name="brand_subtitle">VIVO V40e 5G • PRO TELEMETRY</string>
+    <string name="tab_hud">HUD</string>
+    <string name="tab_fps">FPS &amp; MODE</string>
+    <string name="tab_apps">APPS</string>
+    <string name="tab_network">PING &amp; SYS</string>
+    <string name="boost_now">BOOST NOW</string>
+    <string name="boost_scanning">OPTIMIZING SYSTEM…</string>
+    <string name="boost_active">BOOST ACTIVE</string>
+    <string name="launch_ff_max">LAUNCH FREE FIRE MAX</string>
+    <string name="launch_ff">LAUNCH FREE FIRE</string>
+    <string name="install_ff_max">GET FREE FIRE MAX</string>
+    <string name="grant_usage_access">GRANT USAGE ACCESS</string>
+    <string name="grant_dnd_access">ENABLE DND PERMISSION</string>
+    <string name="test_ping_now">RUN PING DIAGNOSTIC</string>
+    <string name="clean_selected_apps">TRIM BACKGROUND APPS</string>
+</resources>

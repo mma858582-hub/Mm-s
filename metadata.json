@@ -1,0 +1,6 @@
+{
+  "name": "FF MAX BOOSTER",
+  "description": "Futuristic red and black Android gaming booster and live hardware monitor designed for Free Fire MAX and Vivo V40e 5G.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
